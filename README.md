@@ -28,6 +28,10 @@ Public maturity is **SOFTWARE_LIMITED** with no product claim, the resolution re
 The historical Hub surrogate `model.joblib` is no longer listed in the model or the kernel
 repository (checked against the public Hub API on 2026-11-06).
 
+## Scope and data boundary
+
+The repository's clinical-use status is UNKNOWN. The excerpt does not establish that it is non-clinical, does not state whether patient data or PHI are accepted, and does not state a synthetic-only data boundary.
+
 ## What this is NOT
 
 - Not a `model.joblib` surrogate. Any copy of that historical file is **QUARANTINED** executable serialization: never `joblib.load` it. GitHub source is the approved path.
