@@ -9,7 +9,7 @@ description = "Provenance-DAG control and in-toto / SLSA interop. Software kerne
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "Stephen P. Lutar / SZL Holdings" }]
 keywords = ["provenance", "in-toto", "slsa", "receipts", "kernel-hub", "szl-holdings"]
 # Stdlib only. Optional at runtime: torch (tensor_digest), pynvml (energy).
