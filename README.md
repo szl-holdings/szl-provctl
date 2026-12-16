@@ -24,7 +24,7 @@ fail closed; honest-BLOCKED nodes are surfaced, never dropped), and can record a
 energy delta around one kernel call. Pure Python, standard library only; a CPU is enough.
 
 Public maturity is **SOFTWARE_LIMITED** with no product claim, the resolution recorded in
-[szl-hf-frontier#7](https://github.com/szl-holdings/szl-hf-frontier/issues/7) (closed 2026-09-04).
+szl-hf-frontier#7 (`szl-holdings/szl-hf-frontier/issues/7`, private repository; link removed) (closed 2026-09-04).
 The historical Hub surrogate `model.joblib` is no longer listed in the model or the kernel
 repository (checked against the public Hub API on 2026-11-06).
 
